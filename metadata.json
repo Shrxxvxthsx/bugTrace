@@ -1,0 +1,7 @@
+{
+  "name": "bugTrace",
+  "description": "A world-class bug tracking and issue management tool for high-performance development teams, featuring real-time analytics, AI-assisted bug summaries, and a comprehensive audit trail.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
